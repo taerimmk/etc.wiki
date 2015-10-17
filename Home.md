@@ -1,3 +1,5 @@
+600851475143의 소인수 중에서 가장 큰 수를 구하세요.(form http://euler.synap.co.kr) 코드입니다.
+
 public class MaxSosu {
     public static void main(String[] args) {
         String numStr = "600851475143";
